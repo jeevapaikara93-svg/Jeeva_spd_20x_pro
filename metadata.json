@@ -1,0 +1,6 @@
+{
+  "name": "Jeeva SPD-20X Pro",
+  "description": "Professional Roland-style 8-pad electronic Octapad with 500 patches, built-in drum and Indian percussion sounds, MP3/WAV import, Indian Taal rhythm patterns, and WAV recording export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

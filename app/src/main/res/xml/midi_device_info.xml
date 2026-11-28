@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<devices>
+    <device manufacturer="Jeeva Audio" product="SPD-20X Pro">
+        <output-port name="SPD-20X Pads Out" />
+        <input-port name="SPD-20X Trigger In" />
+    </device>
+</devices>
